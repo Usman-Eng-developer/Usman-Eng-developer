@@ -1,3 +1,3 @@
-## Hi there 👋
+<h2>Hi there 👋</h2>
 
-[![GitHub Streak](https://demolab.com)](https://git.io)
+<img src="https://demolab.com" alt="GitHub Streak" />
